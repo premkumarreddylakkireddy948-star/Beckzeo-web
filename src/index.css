@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian: #111111;
+  --color-ivory: #F5F0E8;
+  --color-sand: #C9B99F;
+  --color-stone: #77736C;
+  --color-gold: #C59B4A;
+  --color-white: #FFFFFF;
+
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #F5F0E8;
+    color: #111111;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  button,
+  a {
+    cursor: pointer;
+  }
+}
+
+/* Signature serif wordmark with horizontal line matching the official BECKZEO print */
+.beckzeo-wordmark {
+  font-family: var(--font-display);
+  position: relative;
+  display: inline-block;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.beckzeo-wordmark::after {
+  content: '';
+  position: absolute;
+  left: -2%;
+  right: -2%;
+  top: 52%;
+  height: 1.5px;
+  background-color: currentColor;
+  pointer-events: none;
+}
+
+/* Subtle editorial reveal animations */
+.reveal-up {
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity 0.85s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.85s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-up.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal-up {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
