@@ -36,7 +36,7 @@ export function EarlyAccessSection() {
   return (
     <section
       id="early-access"
-      className="relative overflow-hidden bg-[#171717] py-24 text-[#F5F0E8] sm:py-32"
+      className="relative overflow-hidden bg-[#111111] py-16 text-[#F5F0E8] sm:py-24 lg:py-32"
     >
       <div
         aria-hidden="true"
@@ -45,26 +45,26 @@ export function EarlyAccessSection() {
 
       <div
         ref={ref}
-        className={`reveal-up mx-auto max-w-4xl px-6 text-center lg:px-10 ${
+        className={`reveal-up mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-10 ${
           isVisible ? 'is-visible' : ''
         }`}
       >
-        <p className="text-[11px] font-medium uppercase tracking-[0.34em] text-[#C9B99F]">
+        <p className="text-[10px] font-medium uppercase tracking-[0.28em] text-[#C59B4A] sm:text-[11px] sm:tracking-[0.34em]">
           {COMING_SOON_CONTENT.eyebrow}
         </p>
 
-        <h2 className="mt-5 font-display text-4xl font-normal tracking-[0.04em] text-[#F5F0E8] sm:text-5xl md:text-6xl">
+        <h2 className="mt-4 font-display text-3xl font-normal tracking-[0.03em] text-[#F5F0E8] sm:mt-5 sm:text-5xl md:text-6xl">
           {COMING_SOON_CONTENT.heading}
         </h2>
 
-        <p className="mx-auto mt-6 max-w-xl text-base leading-relaxed text-[#C9B99F]/90 sm:text-lg">
+        <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-[#C9B99F]/90 sm:mt-6 sm:text-base lg:text-lg">
           {COMING_SOON_CONTENT.description}
         </p>
 
         <form
           onSubmit={handleSubmit}
           noValidate
-          className="mx-auto mt-10 max-w-xl"
+          className="mx-auto mt-8 max-w-xl sm:mt-10"
           aria-label="Early-access email registration"
         >
           <div className="flex flex-col gap-3 sm:flex-row sm:items-stretch">
@@ -84,12 +84,12 @@ export function EarlyAccessSection() {
               placeholder={COMING_SOON_CONTENT.emailPlaceholder}
               aria-invalid={Boolean(fieldError)}
               aria-describedby={fieldError ? 'early-access-error' : undefined}
-              className="h-14 flex-1 border border-[#77736C]/60 bg-white/5 px-5 text-sm text-[#F5F0E8] placeholder:text-[#77736C] focus:border-[#C9B99F] focus:outline-none"
+              className="h-12 w-full flex-1 border border-[#77736C]/60 bg-white/5 px-4 text-sm text-[#F5F0E8] placeholder:text-[#77736C] focus:border-[#C59B4A] focus:outline-none sm:h-14 sm:px-5"
             />
             <button
               type="submit"
               disabled={isSubmitting}
-              className="group inline-flex h-14 items-center justify-center gap-3 bg-[#F5F0E8] px-7 text-xs font-semibold uppercase tracking-[0.22em] text-[#171717] transition-colors duration-300 hover:bg-[#C9B99F] disabled:cursor-not-allowed disabled:opacity-65"
+              className="group inline-flex h-12 w-full items-center justify-center gap-3 bg-[#F5F0E8] px-6 text-xs font-semibold uppercase tracking-[0.2em] text-[#111111] transition-colors duration-300 hover:bg-[#C59B4A] disabled:cursor-not-allowed disabled:opacity-65 sm:h-14 sm:w-auto sm:px-7 sm:tracking-[0.22em]"
             >
               {isSubmitting ? (
                 <>
@@ -120,9 +120,9 @@ export function EarlyAccessSection() {
             <div
               role="status"
               aria-live="polite"
-              className={`mt-5 border px-5 py-4 text-left text-xs leading-relaxed ${
+              className={`mt-5 border px-4 py-4 text-left text-xs leading-relaxed sm:px-5 ${
                 result.mode === 'backend'
-                  ? 'border-[#C9B99F]/50 bg-[#C9B99F]/10 text-[#F5F0E8]'
+                  ? 'border-[#C59B4A]/50 bg-[#C59B4A]/10 text-[#F5F0E8]'
                   : result.mode === 'local-preview'
                     ? 'border-[#C9B99F]/40 bg-white/5 text-[#F5F0E8]'
                     : 'border-red-400/40 bg-red-950/30 text-red-200'
@@ -130,9 +130,9 @@ export function EarlyAccessSection() {
             >
               <div className="flex items-start gap-3">
                 {result.mode === 'backend' ? (
-                  <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#C9B99F]" />
+                  <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#C59B4A]" />
                 ) : result.mode === 'local-preview' ? (
-                  <Info className="mt-0.5 h-4 w-4 shrink-0 text-[#C9B99F]" />
+                  <Info className="mt-0.5 h-4 w-4 shrink-0 text-[#C59B4A]" />
                 ) : (
                   <AlertCircle className="mt-0.5 h-4 w-4 shrink-0 text-red-300" />
                 )}
@@ -151,7 +151,7 @@ export function EarlyAccessSection() {
           )}
         </form>
 
-        <p className="mt-6 text-[11px] uppercase tracking-[0.24em] text-[#77736C]">
+        <p className="mt-6 text-[10px] uppercase tracking-[0.2em] text-[#77736C] sm:text-[11px] sm:tracking-[0.24em]">
           {COMING_SOON_CONTENT.footnote}
         </p>
       </div>

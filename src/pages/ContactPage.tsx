@@ -58,17 +58,17 @@ export function ContactPage() {
   };
 
   return (
-    <div className="bg-[#F5F0E8] pt-20 text-[#111111]">
+    <div className="bg-[#F5F0E8] pt-16 text-[#111111] sm:pt-20">
       {/* Header */}
-      <section className="bg-[#111111] py-20 text-[#F5F0E8] sm:py-24">
-        <div className="mx-auto max-w-7xl px-6 lg:px-10">
-          <p className="text-[11px] font-medium uppercase tracking-[0.32em] text-[#C59B4A]">
+      <section className="bg-[#111111] py-14 text-[#F5F0E8] sm:py-20 lg:py-24">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
+          <p className="text-[10px] font-medium uppercase tracking-[0.28em] text-[#C59B4A] sm:text-[11px] sm:tracking-[0.32em]">
             Get in Touch
           </p>
-          <h1 className="mt-4 font-display text-5xl font-normal tracking-[0.02em] sm:text-6xl">
+          <h1 className="mt-3 font-display text-4xl font-normal tracking-[0.02em] sm:mt-4 sm:text-5xl lg:text-6xl">
             CONTACT BECKZEO
           </h1>
-          <p className="mt-5 max-w-xl text-base leading-relaxed text-[#C9B99F]/90">
+          <p className="mt-4 max-w-xl text-sm leading-relaxed text-[#C9B99F]/90 sm:mt-5 sm:text-base">
             {BRAND_CONFIG.description} {BRAND_CONFIG.promise} Connect with us directly via Instagram
             or send an inquiry below.
           </p>
@@ -76,10 +76,10 @@ export function ContactPage() {
       </section>
 
       {/* Main Content */}
-      <section className="py-16 sm:py-24">
-        <div className="mx-auto grid max-w-7xl grid-cols-1 gap-14 px-6 lg:grid-cols-12 lg:px-10">
+      <section className="py-14 sm:py-20 lg:py-24">
+        <div className="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-4 sm:gap-14 sm:px-6 lg:grid-cols-12 lg:px-10">
           {/* Contact Details Sidebar */}
-          <aside className="space-y-10 lg:col-span-5">
+          <aside className="space-y-8 lg:col-span-5 lg:space-y-10">
             <div>
               <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-[#77736C]">
                 Direct Channels
@@ -96,13 +96,13 @@ export function ContactPage() {
             <div className="space-y-6 border-t border-[#111111]/15 pt-8">
               <div className="flex items-start gap-4">
                 <Mail className="mt-0.5 h-5 w-5 shrink-0 text-[#111111]" strokeWidth={1.6} />
-                <div>
+                <div className="min-w-0">
                   <p className="text-[11px] font-semibold uppercase tracking-[0.24em] text-[#77736C]">
                     Email Address
                   </p>
                   {isPlaceholderEmail ? (
                     <div className="mt-1">
-                      <p className="text-sm font-medium text-[#111111]">{displayEmail}</p>
+                      <p className="break-all text-sm font-medium text-[#111111]">{displayEmail}</p>
                       <p className="mt-1 text-xs text-[#77736C]">
                         Placeholder email — configure{' '}
                         <code className="text-[#111111]">VITE_CONTACT_EMAIL</code> in{' '}
@@ -112,7 +112,7 @@ export function ContactPage() {
                   ) : (
                     <a
                       href={`mailto:${displayEmail}`}
-                      className="mt-1 inline-block text-sm font-medium text-[#111111] underline decoration-[#C59B4A] underline-offset-4 hover:text-[#77736C]"
+                      className="mt-1 inline-block break-all text-sm font-medium text-[#111111] underline decoration-[#C59B4A] underline-offset-4 hover:text-[#77736C]"
                     >
                       {displayEmail}
                     </a>
@@ -137,7 +137,7 @@ export function ContactPage() {
                 <InstagramAction
                   variant="button"
                   label={`Message ${BRAND_CONFIG.instagramHandle}`}
-                  className="group inline-flex items-center border border-[#111111] bg-[#FFFFFF] px-5 py-3 text-xs font-semibold uppercase tracking-[0.2em] text-[#111111] transition-colors hover:bg-[#111111] hover:text-[#F5F0E8]"
+                  className="group inline-flex min-h-[48px] w-full items-center justify-center border border-[#111111] bg-[#FFFFFF] px-5 py-3 text-xs font-semibold uppercase tracking-[0.2em] text-[#111111] transition-colors hover:bg-[#111111] hover:text-[#F5F0E8] sm:w-auto"
                 />
               </div>
 
@@ -152,7 +152,7 @@ export function ContactPage() {
                       href={founder.instagramUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="font-medium text-[#111111] underline decoration-[#C59B4A] underline-offset-4 hover:text-[#C59B4A]"
+                      className="inline-flex min-h-[40px] items-center font-medium text-[#111111] underline decoration-[#C59B4A] underline-offset-4 hover:text-[#C59B4A]"
                     >
                       {founder.handle}
                     </a>
@@ -163,7 +163,7 @@ export function ContactPage() {
           </aside>
 
           {/* Contact Form */}
-          <div className="border border-[#111111]/15 bg-[#FFFFFF] p-6 sm:p-10 lg:col-span-7">
+          <div className="border border-[#111111]/15 bg-[#FFFFFF] p-5 sm:p-8 lg:col-span-7 lg:p-10">
             <h2 className="font-display text-3xl text-[#111111]">SEND A MESSAGE</h2>
             <p className="mt-2 text-sm text-[#77736C]">
               All fields are required. Messages are only confirmed as delivered once verified by a
@@ -275,7 +275,7 @@ export function ContactPage() {
               <button
                 type="submit"
                 disabled={submitting}
-                className="inline-flex h-13 w-full items-center justify-center gap-3 bg-[#111111] px-8 text-xs font-semibold uppercase tracking-[0.24em] text-[#F5F0E8] transition-colors hover:bg-[#C59B4A] hover:text-[#111111] disabled:cursor-not-allowed disabled:opacity-65 sm:w-auto"
+                className="inline-flex min-h-[48px] w-full items-center justify-center gap-3 bg-[#111111] px-8 text-xs font-semibold uppercase tracking-[0.24em] text-[#F5F0E8] transition-colors hover:bg-[#C59B4A] hover:text-[#111111] disabled:cursor-not-allowed disabled:opacity-65 sm:w-auto"
               >
                 {submitting ? (
                   <>

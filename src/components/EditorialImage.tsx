@@ -19,7 +19,7 @@ export function EditorialImage({
   const [failed, setFailed] = useState(false);
 
   return (
-    <div className={`relative overflow-hidden bg-[#171717]/10 ${containerClassName}`}>
+    <div className={`relative overflow-hidden bg-[#111111]/10 ${containerClassName}`}>
       {!loaded && !failed && (
         <div
           aria-hidden="true"
@@ -28,7 +28,7 @@ export function EditorialImage({
       )}
 
       {failed ? (
-        <div className="flex h-full w-full items-center justify-center bg-[#171717] p-6 text-center text-xs uppercase tracking-[0.25em] text-[#C9B99F]">
+        <div className="flex h-full w-full items-center justify-center bg-[#111111] p-6 text-center text-xs uppercase tracking-[0.25em] text-[#C9B99F]">
           BECKZEO Editorial Visual
         </div>
       ) : (

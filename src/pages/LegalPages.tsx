@@ -9,8 +9,8 @@ export function PrivacyPolicyPage() {
   );
 
   return (
-    <div className="bg-[#F5F0E8] pt-20 text-[#171717]">
-      <div className="mx-auto max-w-3xl px-6 py-20 lg:px-10">
+    <div className="bg-[#F5F0E8] pt-16 text-[#171717] sm:pt-20">
+      <div className="mx-auto max-w-3xl px-4 py-14 sm:px-6 sm:py-20 lg:px-10">
         <Link
           to="/"
           className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.22em] text-[#77736C] hover:text-[#171717]"
@@ -86,8 +86,8 @@ export function TermsPage() {
   );
 
   return (
-    <div className="bg-[#F5F0E8] pt-20 text-[#171717]">
-      <div className="mx-auto max-w-3xl px-6 py-20 lg:px-10">
+    <div className="bg-[#F5F0E8] pt-16 text-[#171717] sm:pt-20">
+      <div className="mx-auto max-w-3xl px-4 py-14 sm:px-6 sm:py-20 lg:px-10">
         <Link
           to="/"
           className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.22em] text-[#77736C] hover:text-[#171717]"
@@ -144,15 +144,15 @@ export function NotFoundPage() {
   useDocumentTitle('Page Not Found | BECKZEO');
 
   return (
-    <div className="flex min-h-[75vh] flex-col items-center justify-center bg-[#F5F0E8] px-6 pt-20 text-center text-[#171717]">
+    <div className="flex min-h-[75vh] flex-col items-center justify-center bg-[#F5F0E8] px-4 pt-16 text-center text-[#171717] sm:px-6 sm:pt-20">
       <p className="text-[11px] uppercase tracking-[0.32em] text-[#77736C]">404</p>
-      <h1 className="mt-4 font-display text-5xl">PAGE NOT FOUND</h1>
+      <h1 className="mt-4 font-display text-4xl sm:text-5xl">PAGE NOT FOUND</h1>
       <p className="mt-4 max-w-md text-sm leading-relaxed text-[#77736C]">
         The page you are looking for does not exist or has been moved.
       </p>
       <Link
         to="/"
-        className="mt-8 inline-flex items-center gap-2 bg-[#171717] px-7 py-3.5 text-xs font-semibold uppercase tracking-[0.22em] text-[#F5F0E8] transition-colors hover:bg-[#77736C]"
+        className="mt-8 inline-flex min-h-[48px] items-center gap-2 bg-[#171717] px-7 py-3.5 text-xs font-semibold uppercase tracking-[0.22em] text-[#F5F0E8] transition-colors hover:bg-[#77736C]"
       >
         Return to BECKZEO
       </Link>

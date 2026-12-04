@@ -6,6 +6,7 @@ export interface CollectionLook {
   caption: string;
   image: string;
   imageAlt: string;
+  objectPosition?: string;
 }
 
 export interface FashionCollection {
@@ -21,6 +22,7 @@ export interface FashionCollection {
   statusLabel: string;
   heroImage: string;
   heroImageAlt: string;
+  heroObjectPosition?: string;
   looks: CollectionLook[];
 }
 
@@ -53,6 +55,7 @@ export const FASHION_COLLECTIONS: FashionCollection[] = [
     heroImage: MEDIA.officialTeeReference,
     heroImageAlt:
       'Close-up of BECKZEO Casual oversized washed grey-ivory t-shirt with serif BECKZEO chest print',
+    heroObjectPosition: 'object-[50%_18%]',
     looks: [
       {
         id: 'cas-01',
@@ -61,6 +64,7 @@ export const FASHION_COLLECTIONS: FashionCollection[] = [
         image: MEDIA.officialTeeReference,
         imageAlt:
           'Close-up photograph showing the BECKZEO uppercase serif logo printed across the chest of a washed grey-ivory t-shirt',
+        objectPosition: 'object-[50%_18%]',
       },
       {
         id: 'cas-02',
@@ -69,6 +73,7 @@ export const FASHION_COLLECTIONS: FashionCollection[] = [
         image: MEDIA.collections.essentialTShirts,
         imageAlt:
           'Male model in clean ivory casual t-shirt and tailored dark trousers',
+        objectPosition: 'object-top',
       },
       {
         id: 'cas-03',
@@ -77,6 +82,7 @@ export const FASHION_COLLECTIONS: FashionCollection[] = [
         image: MEDIA.campaign.premiumCasual,
         imageAlt:
           'Male model wearing an ivory relaxed camp-collar casual outfit with dark trousers',
+        objectPosition: 'object-top',
       },
     ],
   },
@@ -145,6 +151,7 @@ export const FASHION_COLLECTIONS: FashionCollection[] = [
     heroImage: MEDIA.streetBrandedTee,
     heroImageAlt:
       'Male model styled in an oversized black BECKZEO chest-printed tee and wide-leg charcoal trousers from BECKZEO Street',
+    heroObjectPosition: 'object-[50%_18%]',
     looks: [
       {
         id: 'str-01',
@@ -153,6 +160,7 @@ export const FASHION_COLLECTIONS: FashionCollection[] = [
         image: MEDIA.streetBrandedTee,
         imageAlt:
           'Male model wearing an oversized matte-black tee with white serif BECKZEO chest print and wide-leg charcoal trousers',
+        objectPosition: 'object-[50%_18%]',
       },
       {
         id: 'str-02',

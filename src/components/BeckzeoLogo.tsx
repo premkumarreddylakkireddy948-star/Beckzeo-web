@@ -10,7 +10,7 @@ interface BeckzeoLogoProps {
 /**
  * Official BECKZEO Brand Lockup:
  * Pairs the supplied golden-wing circular crest with the signature serif
- * strikethrough BECKZEO wordmark.
+ * strikethrough BECKZEO wordmark, scaled cleanly across 320px+ screens.
  */
 export function BeckzeoLogo({
   variant = 'light',
@@ -22,20 +22,20 @@ export function BeckzeoLogo({
 
   const textSize =
     size === 'sm'
-      ? 'text-lg'
+      ? 'text-base sm:text-lg'
       : size === 'lg'
-        ? 'text-3xl sm:text-4xl'
-        : 'text-xl sm:text-2xl';
+        ? 'text-2xl sm:text-3xl md:text-4xl'
+        : 'text-lg sm:text-xl md:text-2xl';
 
   const crestSize =
     size === 'sm'
-      ? 'h-8 w-8'
+      ? 'h-7 w-7 sm:h-8 sm:w-8'
       : size === 'lg'
-        ? 'h-14 w-14'
-        : 'h-10 w-10';
+        ? 'h-12 w-12 sm:h-14 sm:w-14'
+        : 'h-8 w-8 sm:h-10 sm:w-10';
 
   return (
-    <span className={`inline-flex items-center gap-3 select-none ${colorClass} ${className}`}>
+    <span className={`inline-flex items-center gap-2.5 sm:gap-3 select-none ${colorClass} ${className}`}>
       {showCrest && (
         <img
           src={MEDIA.officialLogo}
